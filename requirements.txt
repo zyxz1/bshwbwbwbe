@@ -1,0 +1,8 @@
+flask
+pyinstaller
+discord.py
+requests
+pynput-robocorp-fork
+pillow
+pyautogui
+gunicorn
